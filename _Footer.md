@@ -1,1 +1,1 @@
-![UML](https://raw.githubusercontent.com/wiki/wendy921/hello-world/UMLdiagram.jpg)
+![UML](https://raw.githubusercontent.com/wiki/wendy921/hello-world/ClassDiagram.jpg)
